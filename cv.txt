@@ -1,8 +1,8 @@
 Brian Mulder                                            Curriculum Vitae
-Independent engineering & consulting                        October 2026
+Software Engineer                                          November 2026
 
                               BRIAN MULDER
-                      Software & Systems Engineer
+                            Software Engineer
 
    Sydney, Australia | Australian permanent resident
    https://www.brianmulder.com/
@@ -26,8 +26,9 @@ Contents
    software and platform problems, improve delivery and put AI-assisted
    engineering into practical use.
 
-   I am available for projects, contracts and consulting. I am also open
-   to the right permanent role with people I can learn from.
+   I lead platform engineering at Silicon Quantum Computing, building
+   software and infrastructure to support quantum research and
+   engineering.
 
 
 2. Selected projects and capabilities
@@ -82,7 +83,13 @@ Contents
 
 4. Employment and project detail
 
-4.1. Tessur
+4.1. Silicon Quantum Computing
+   Platform Engineering Lead | Nov 2026 - present
+
+   - Build software and infrastructure that help researchers and
+     engineers run experiments and develop quantum systems.
+
+4.2. Tessur
    Co-founder, Technology and Engineering
    Current
 
@@ -91,7 +98,7 @@ Contents
      Rust/Tauri, TypeScript and Jev classifiers to screen risky
      disclosures locally and warn users. https://tessur.com/
 
-4.2. Independent AI Consultant
+4.3. Independent AI Consultant
    Through Secure Measure
    April 2026
 
@@ -102,7 +109,7 @@ Contents
      Used demonstrations and wrote a synthesis of the discussion and
      possible next steps.
 
-4.3. Optus
+4.4. Optus
    Associate Director
    Feb 2023 - Nov 2025
 
@@ -121,7 +128,7 @@ Contents
    - Established talent standards through bar-raiser hiring loops and
      promotion panels aligned with a common career architecture.
 
-4.4. Commonwealth Bank
+4.5. Commonwealth Bank
    Platform Engineering and Leadership
    Sep 2016 - Jan 2023
 
@@ -140,7 +147,7 @@ Contents
    - Combined hands-on delivery with service management, engineering
      standards and executive stakeholder engagement.
 
-4.5. Jumo
+4.6. Jumo
    Platform Engineer
    2015 - 2016
 
@@ -151,7 +158,7 @@ Contents
    - Established CI/CD and operational readiness. Mentored a growing
      team across multiple squads.
 
-4.6. Amazon Web Services EC2
+4.7. Amazon Web Services EC2
    Software Development Engineer II
    2013 - 2015
 
@@ -160,7 +167,7 @@ Contents
      bootstrap new regions and maintain existing regions, including work
      on the Sydney buildout.
 
-4.7. FirstRand Group, Global Transactional Services
+4.8. FirstRand Group, Global Transactional Services
    Software Engineer
    2011 - 2012
 
@@ -168,7 +175,7 @@ Contents
      components, financial facade services and telephony/CRM
      integrations.
 
-4.8. Dariel Solutions
+4.9. Dariel Solutions
    Software Engineer
    2006 - 2011
 
