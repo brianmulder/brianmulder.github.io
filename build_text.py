@@ -29,12 +29,12 @@ STYLES = {
     'contact': ParagraphStyle('contact', fontName='CVSans', fontSize=9.5,
                               leading=12, textColor=INK, spaceAfter=3),
     'section': ParagraphStyle('section', fontName='CVSans-Bold', fontSize=10.5,
-                              leading=13, textColor=INK, spaceBefore=7, spaceAfter=5,
+                              leading=12.5, textColor=INK, spaceBefore=5, spaceAfter=5,
                               keepWithNext=True),
     'body': ParagraphStyle('body', fontName='CVSans', fontSize=10.5,
-                           leading=13, textColor=INK, spaceAfter=3.8),
+                           leading=12.5, textColor=INK, spaceAfter=3.8),
     'role': ParagraphStyle('role', fontName='CVSans-Bold', fontSize=10.5,
-                           leading=13, textColor=INK, spaceBefore=7, spaceAfter=4,
+                           leading=12.5, textColor=INK, spaceBefore=5, spaceAfter=4,
                            keepWithNext=True),
 }
 
@@ -142,7 +142,7 @@ def build():
         if detailed:
             story += [PageBreak()] + employment(sections)
         doc = SimpleDocTemplate(str(ROOT / name), pagesize=A4, leftMargin=42,
-                                rightMargin=42, topMargin=34, bottomMargin=42,
+                                rightMargin=42, topMargin=32, bottomMargin=35,
                                 pageCompression=1, invariant=1)
         doc.build(story, onFirstPage=footer, onLaterPages=footer,
                   canvasmaker=public_canvas)

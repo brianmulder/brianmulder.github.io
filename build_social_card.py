@@ -20,5 +20,5 @@ draw.text((80, 128), "Brian Mulder", font=ImageFont.truetype(str(bold), 36), fil
 for y, line in zip((242, 319, 396), ("Software, AI", "and things", "worth building.")):
     draw.text((80, y), line, font=ImageFont.truetype(str(bold), 60), fill="#f7f1df")
 draw.line((80, 535, 1120, 535), fill="#938b76", width=2)
-draw.text((80, 557), "Software engineer · Consultant · Sydney", font=ImageFont.truetype(str(regular), 28), fill="#eae2cf")
+draw.text((80, 557), "Software engineer · Sydney", font=ImageFont.truetype(str(regular), 28), fill="#eae2cf")
 image.save(args.output, optimize=True)
